@@ -1,0 +1,32 @@
+<svg viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="80%">
+      <stop offset="0%" stop-color="#8fe073"/>
+      <stop offset="50%" stop-color="#2f7d3a"/>
+      <stop offset="100%" stop-color="#0e2a12"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <g fill="#c9f0b8" opacity="0.55">
+    <circle cx="300" cy="420" r="90"/>
+    <circle cx="600" cy="380" r="110"/>
+    <circle cx="470" cy="300" r="80"/>
+    <circle cx="230" cy="300" r="60"/>
+    <circle cx="680" cy="480" r="60"/>
+  </g>
+  <g stroke="#17121c" stroke-width="16" stroke-linejoin="round">
+    <rect x="380" y="560" width="140" height="380" rx="26" fill="#55b862"/>
+    <rect x="360" y="480" width="180" height="100" rx="20" fill="#3f9c2e"/>
+    <rect x="410" y="380" width="80" height="110" rx="16" fill="#2f7d3a"/>
+  </g>
+  <g stroke="#17121c" stroke-width="10" fill="#e04b4b">
+    <circle cx="450" cy="700" r="30"/>
+  </g>
+  <g fill="#fff8e6" stroke="#17121c" stroke-width="6">
+    <path d="M420 700 l16 -22 h28 l16 22 -16 22 h-28 z"/>
+  </g>
+  <g fill="#17121c">
+    <circle cx="430" cy="820" r="10"/>
+    <circle cx="470" cy="820" r="10"/>
+  </g>
+</svg>

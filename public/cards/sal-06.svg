@@ -1,0 +1,23 @@
+<svg viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="80%">
+      <stop offset="0%" stop-color="#ff9a5a"/>
+      <stop offset="50%" stop-color="#c93030"/>
+      <stop offset="100%" stop-color="#4a1010"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <g stroke="#17121c" stroke-width="12" fill="#ffcf5c" opacity="0.85">
+    <path d="M450 40 L510 300 L780 220 L560 440 L840 520 L560 560 L760 800 L470 660 L420 1000 L360 660 L120 820 L320 540 L40 480 L340 440 L100 220 L390 300 Z"/>
+  </g>
+  <g stroke="#17121c" stroke-width="18" stroke-linejoin="round">
+    <path d="M370 560 L340 700 L560 720 L530 560 L560 460 L580 350 L490 300 L410 350 L340 460 Z" fill="#e04b4b"/>
+    <path d="M330 730 L570 730 L610 1100 Q610 1150 550 1150 L350 1150 Q290 1150 290 1100 Z" fill="#c93030"/>
+  </g>
+  <g fill="none" stroke="#ffe36b" stroke-width="12" stroke-linecap="round">
+    <path d="M180 850 Q120 900 170 960"/>
+    <path d="M720 850 Q780 900 730 960"/>
+    <path d="M450 780 Q400 850 450 920"/>
+    <path d="M450 780 Q500 850 450 920"/>
+  </g>
+</svg>

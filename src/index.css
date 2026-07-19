@@ -1,0 +1,1236 @@
+:root {
+  --bg-dark: #120e1a;
+  --bg-panel: #211a30;
+  --bg-panel-2: #2a2140;
+  --border: #4a3a68;
+  --ink: #17121c;
+  --text: #f5efe0;
+  --text-dim: #b8a9d8;
+
+  --col-antojito: #c9761f;
+  --col-antojito-2: #f2a33c;
+  --col-salsa: #a12626;
+  --col-salsa-2: #e04b4b;
+  --col-travesura: #2f7d3a;
+  --col-travesura-2: #55b862;
+  --col-sazon-fuerte: #5b2d8a;
+  --col-sazon-fuerte-2: #8c4fc9;
+  --col-sazon-debil: #7a5ba8;
+  --col-sazon-debil-2: #b498e0;
+
+  --stroke: 3px solid var(--ink);
+  --stroke-thick: 4px solid var(--ink);
+  --pop-shadow: 3px 3px 0 var(--ink);
+  --pop-shadow-lg: 4px 4px 0 var(--ink);
+
+  color-scheme: dark;
+  font-family: "Baloo 2", "Segoe UI", system-ui, sans-serif;
+  color: var(--text);
+  background: radial-gradient(ellipse at top, #2c2248 0%, var(--bg-dark) 70%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1, h2, h3 {
+  margin: 0;
+  font-family: "Luckiest Guy", cursive;
+}
+
+button {
+  font-family: "Baloo 2", sans-serif;
+  font-weight: 700;
+  cursor: pointer;
+  border: var(--stroke);
+  background: var(--bg-panel-2);
+  color: var(--text);
+  border-radius: 12px;
+  padding: 8px 14px;
+  font-size: 14px;
+  box-shadow: var(--pop-shadow);
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+button:hover:not(:disabled) {
+  background: #362a52;
+  transform: translateY(-1px);
+}
+
+button:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow: 1px 1px 0 var(--ink);
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* ---------- Menú inicial ---------- */
+
+.menu-inicio {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-align: center;
+  padding: 20px;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(245, 195, 67, 0.12) 0%, transparent 55%),
+    radial-gradient(ellipse at top, #2c2248 0%, var(--bg-dark) 70%);
+}
+
+.menu-logo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 6px solid #f5c343;
+  background: radial-gradient(circle at 35% 30%, #ffe08a, #f5a623 55%, #d97b1a 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 56px;
+  box-shadow: 0 0 0 8px rgba(0, 0, 0, 0.25) inset, var(--pop-shadow-lg);
+  margin-bottom: 8px;
+}
+
+.menu-inicio h1 {
+  font-size: 56px;
+  color: #f5c343;
+  letter-spacing: 2px;
+  -webkit-text-stroke: 3px var(--ink);
+  paint-order: stroke fill;
+  transform: rotate(-2deg);
+  margin-bottom: 4px;
+}
+
+.subtitulo {
+  color: var(--text-dim);
+  margin-bottom: 20px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  font-size: 13px;
+}
+
+.menu-botones {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.menu-botones button {
+  font-family: "Luckiest Guy", cursive;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+  padding: 16px 26px;
+  background: linear-gradient(160deg, var(--col-antojito-2), var(--col-antojito));
+  color: var(--ink);
+  border: var(--stroke-thick);
+  box-shadow: var(--pop-shadow-lg);
+}
+
+.menu-botones button:nth-child(2) {
+  background: linear-gradient(160deg, #c98cf0, var(--col-sazon-fuerte));
+  color: #fff8e6;
+}
+
+.menu-botones-secundarios {
+  margin-top: 4px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.menu-botones-secundarios button {
+  font-family: "Baloo 2", sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: normal;
+  padding: 10px 18px;
+  background: var(--bg-panel-2);
+  color: var(--text);
+  border: var(--stroke);
+  box-shadow: var(--pop-shadow);
+}
+
+/* ---------- Guía del tutorial ---------- */
+
+.guia-tutorial {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: linear-gradient(160deg, #ffe08a, #f5a623);
+  color: var(--ink);
+  border: var(--stroke-thick);
+  border-radius: 14px;
+  box-shadow: var(--pop-shadow-lg);
+  padding: 10px 14px;
+  font-weight: 700;
+  font-size: 13px;
+  animation: fx-fade-in 0.3s ease-out;
+}
+
+.guia-tutorial-icono {
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.guia-tutorial-texto {
+  flex: 1;
+  line-height: 1.35;
+}
+
+.guia-tutorial-progreso {
+  flex-shrink: 0;
+  background: var(--ink);
+  color: #fff8e6;
+  border-radius: 8px;
+  padding: 2px 8px;
+  font-size: 12px;
+}
+
+/* ---------- Cómo jugar ---------- */
+
+.reglas {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 24px 16px;
+}
+
+.reglas h2 {
+  font-size: 30px;
+  color: #f5c343;
+  -webkit-text-stroke: 2px var(--ink);
+  paint-order: stroke fill;
+}
+
+.reglas-cuerpo {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 700px;
+  width: 100%;
+}
+
+.regla-seccion {
+  background: var(--bg-panel-2);
+  border: var(--stroke);
+  border-radius: 14px;
+  box-shadow: var(--pop-shadow);
+  padding: 14px 18px;
+  text-align: left;
+}
+
+.regla-seccion h3 {
+  font-size: 16px;
+  color: var(--col-antojito-2);
+  margin-bottom: 6px;
+  font-family: "Luckiest Guy", cursive;
+  font-weight: normal;
+}
+
+.regla-seccion p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text);
+  margin: 0;
+}
+
+.reglas-chips {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.reglas-chip {
+  border: 3px solid var(--ink);
+  border-radius: 10px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.reglas-botones {
+  display: flex;
+  gap: 14px;
+  margin-top: 6px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* ---------- Selección de mazo ---------- */
+
+.seleccion-mazo {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding: 20px;
+}
+
+.seleccion-mazo h2 {
+  font-size: 30px;
+  color: #f5c343;
+  -webkit-text-stroke: 2px var(--ink);
+  paint-order: stroke fill;
+}
+
+.lista-mazos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  max-width: 900px;
+}
+
+.tarjeta-mazo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  text-align: left;
+  background: var(--bg-panel-2);
+  border: var(--stroke-thick);
+  border-radius: 16px;
+  box-shadow: var(--pop-shadow-lg);
+  padding: 16px;
+  min-height: 140px;
+}
+
+.tarjeta-mazo:hover:not(:disabled) {
+  transform: translateY(-3px);
+}
+
+.tarjeta-mazo-nombre {
+  font-family: "Luckiest Guy", cursive;
+  font-size: 20px;
+  letter-spacing: 0.5px;
+  color: var(--col-antojito-2);
+}
+
+.tarjeta-mazo-desc {
+  font-size: 13px;
+  color: var(--text-dim);
+  line-height: 1.3;
+}
+
+.tarjeta-mazo-total {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink);
+  background: var(--col-antojito-2);
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  padding: 2px 8px;
+  margin-top: auto;
+}
+
+/* ---------- Pantallas de estado ---------- */
+
+.pantalla-final,
+.pantalla-handoff {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  text-align: center;
+  padding: 20px;
+}
+
+.pantalla-final h1,
+.pantalla-handoff h1 {
+  font-size: 34px;
+  color: #f5c343;
+  -webkit-text-stroke: 2px var(--ink);
+  paint-order: stroke fill;
+  animation: entrada-rebote 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.pantalla-handoff p {
+  color: var(--text-dim);
+}
+
+.pantalla-handoff,
+.pantalla-final {
+  animation: fx-fade-in 0.3s ease-out;
+}
+
+@keyframes entrada-rebote {
+  0% {
+    transform: scale(0.6) rotate(-5deg);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(1.08) rotate(2deg);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 1;
+  }
+}
+
+@keyframes fx-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ---------- Juego ---------- */
+
+.game-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 10px;
+  gap: 8px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.game-shell.sacudida {
+  animation: fx-sacudida 0.35s ease-in-out;
+}
+
+@keyframes fx-sacudida {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-6px);
+  }
+  40% {
+    transform: translateX(5px);
+  }
+  60% {
+    transform: translateX(-4px);
+  }
+  80% {
+    transform: translateX(2px);
+  }
+}
+
+.turno-info {
+  display: inline-block;
+  animation: fx-turno-in 0.25s ease-out;
+}
+
+@keyframes fx-turno-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--bg-panel-2);
+  border: var(--stroke-thick);
+  border-radius: 14px;
+  box-shadow: var(--pop-shadow);
+  padding: 8px 14px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.top-bar-botones {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-salir {
+  font-size: 12px;
+  padding: 4px 10px;
+}
+
+.btn-sonido {
+  font-size: 14px;
+  padding: 4px 8px;
+}
+
+.log-panel {
+  background: #150f22;
+  border: var(--stroke);
+  border-radius: 12px;
+  padding: 6px 12px;
+  font-size: 12px;
+  color: var(--text-dim);
+  max-height: 90px;
+  overflow-y: auto;
+}
+
+/* ---------- Campo de jugador ---------- */
+
+.player-field {
+  background: var(--bg-panel);
+  border: var(--stroke-thick);
+  border-radius: 18px;
+  box-shadow: var(--pop-shadow-lg);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.player-field-rival {
+  border-color: #5a3450;
+}
+
+.field-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.vida-box {
+  display: flex;
+  flex-direction: column;
+  min-width: 120px;
+  background: var(--bg-panel-2);
+  border: var(--stroke);
+  border-radius: 12px;
+  padding: 4px 12px;
+  box-shadow: var(--pop-shadow);
+}
+
+.vida-box.vida-flash-dano {
+  animation: fx-vida-dano 0.5s ease-out;
+}
+
+.vida-box.vida-flash-cura {
+  animation: fx-vida-cura 0.5s ease-out;
+}
+
+@keyframes fx-vida-dano {
+  0%,
+  100% {
+    background: var(--bg-panel-2);
+    transform: scale(1);
+  }
+  30% {
+    background: rgba(224, 75, 75, 0.45);
+    transform: scale(1.08);
+  }
+}
+
+@keyframes fx-vida-cura {
+  0%,
+  100% {
+    background: var(--bg-panel-2);
+    transform: scale(1);
+  }
+  30% {
+    background: rgba(85, 184, 98, 0.45);
+    transform: scale(1.08);
+  }
+}
+
+.vida-nombre {
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--text-dim);
+}
+
+.vida-puntos {
+  font-family: "Luckiest Guy", cursive;
+  font-size: 22px;
+  letter-spacing: 0.5px;
+  color: var(--col-antojito-2);
+}
+
+.zona-sazones {
+  display: flex;
+  gap: 6px;
+}
+
+.deck-info {
+  display: flex;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.deck-count,
+.bote-count {
+  background: var(--bg-panel-2);
+  border: var(--stroke);
+  border-radius: 10px;
+  padding: 4px 10px;
+  cursor: default;
+  box-shadow: var(--pop-shadow);
+}
+
+.bote-count {
+  cursor: pointer;
+}
+
+.bote-count:hover {
+  background: #362a52;
+  transform: translateY(-1px);
+}
+
+.zona-antojitos {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 6px;
+}
+
+.zona-hechizos-trampas {
+  display: flex;
+  gap: 16px;
+}
+
+.zona-salsas,
+.zona-travesuras {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  flex: 1;
+}
+
+.monster-slot,
+.spelltrap-slot,
+.sazon-slot {
+  border: 2px dashed #5a4a80;
+  border-radius: 12px;
+  min-height: 129px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.zona-antojitos .monster-slot {
+  border-color: #a3691f;
+  background: rgba(242, 163, 60, 0.06);
+}
+
+.zona-salsas .spelltrap-slot {
+  border-color: var(--col-salsa);
+  background: rgba(224, 75, 75, 0.06);
+}
+
+.zona-travesuras .spelltrap-slot {
+  border-color: var(--col-travesura);
+  background: rgba(85, 184, 98, 0.06);
+}
+
+.sazon-slot {
+  border-color: var(--col-sazon-debil);
+  background: rgba(180, 152, 224, 0.06);
+}
+
+.slot-vacio {
+  cursor: default;
+}
+
+.slot-label {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.slot-label::before {
+  font-size: 20px;
+  opacity: 0.6;
+}
+
+.zona-antojitos .slot-label::before {
+  content: "🌮";
+}
+
+.zona-salsas .slot-label::before {
+  content: "🧴";
+}
+
+.zona-travesuras .slot-label::before {
+  content: "🪤";
+}
+
+.sazon-slot .slot-label::before {
+  content: "✨";
+}
+
+.slot-defensa {
+  border-color: #4c7ee0;
+}
+
+.slot-resaltado {
+  outline: 3px solid #ffd23f;
+  outline-offset: 1px;
+  border-radius: 12px;
+}
+
+/* ---------- Cartas ---------- */
+/* El "lienzo" de cada carta se dibuja siempre a 600x800px (igual que el
+   marco de referencia) y se reescala con transform: scale() según el
+   tamaño en el que se use (mano/campo vs. modales). Así el diseño se
+   mantiene nítido y proporcional en cualquier tamaño. */
+
+.card-frame {
+  position: relative;
+  overflow: hidden;
+  border-radius: 5px;
+  flex-shrink: 0;
+  cursor: pointer;
+  user-select: none;
+  animation: card-pop 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes card-pop {
+  0% {
+    transform: scale(0.4) rotate(-8deg);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(1.08) rotate(3deg);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 1;
+  }
+}
+
+.card-frame--default {
+  width: 108px;
+  height: 144px;
+}
+
+.card-frame--small {
+  width: 92px;
+  height: 123px;
+}
+
+.card-frame--grande {
+  width: 320px;
+  height: 427px;
+  cursor: default;
+}
+
+.card-frame--selectable:hover {
+  transform: translateY(-4px);
+}
+
+.card-frame--selected {
+  outline: 3px solid #ffd23f;
+  outline-offset: 1px;
+}
+
+.card-frame--disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.card-canvas {
+  width: 600px;
+  height: 800px;
+  border-radius: 26px;
+  border: 6px solid #17121c;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  font-family: "Baloo 2", sans-serif;
+  transform-origin: top left;
+}
+
+.card-frame--grande .card-canvas {
+  transform: scale(0.53333);
+}
+
+.card-lupa {
+  position: absolute;
+  bottom: 3px;
+  right: 3px;
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: rgba(10, 8, 16, 0.65);
+  color: #fff8e6;
+  font-size: 10px;
+  line-height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.card-lupa:hover {
+  background: rgba(10, 8, 16, 0.9);
+}
+
+.card-frame--grande .card-lupa {
+  display: none;
+}
+
+.card-frame--default .card-canvas {
+  transform: scale(0.18);
+}
+
+.card-frame--small .card-canvas {
+  transform: scale(0.15333);
+}
+
+.card-canvas--front {
+  background: #fbf2df;
+  background-image: radial-gradient(circle at 50% 20%, #fffaee 0%, #fbf2df 60%, #f3e3c2 100%);
+}
+
+.card-canvas--back {
+  background: #1c1526;
+}
+
+/* -- Frente: nivel, clase, tipo -- */
+
+.nivel-pill {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #fff;
+  border: 4px solid #17121c;
+  border-radius: 14px;
+  padding: 6px 12px;
+  box-shadow: 3px 3px 0 #17121c;
+  font-size: 22px;
+}
+
+.nivel-numero {
+  font-family: "Luckiest Guy", cursive;
+  font-size: 24px;
+  color: #17121c;
+}
+
+.clase-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  border: 4px solid #17121c;
+  border-radius: 14px;
+  padding: 7px 16px;
+  box-shadow: 3px 3px 0 #17121c;
+  font-family: "Baloo 2", sans-serif;
+  font-weight: 800;
+  font-size: 18px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.tipo-tab {
+  position: absolute;
+  top: 110px;
+  left: 16px;
+  border: 4px solid #17121c;
+  border-radius: 0 10px 10px 0;
+  padding: 10px 8px;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  box-shadow: 3px 3px 0 #17121c;
+  font-family: "Baloo 2", sans-serif;
+  font-weight: 800;
+  font-size: 16px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.badge-dorado {
+  background: #f5c343;
+  color: #5a3a05;
+}
+
+.badge-asado {
+  background: #e4572e;
+  color: #fff3e6;
+}
+
+.badge-vapor {
+  background: #cdeee9;
+  color: #1f5b56;
+}
+
+.badge-callejero {
+  background: #8b3fa6;
+  color: #f5e3ff;
+}
+
+.badge-salsa {
+  background: var(--col-salsa);
+  color: #fff8e6;
+}
+
+.badge-travesura {
+  background: var(--col-travesura);
+  color: #0c2b10;
+}
+
+.badge-sazon-fuerte {
+  background: var(--col-sazon-fuerte);
+  color: #fff8e6;
+}
+
+.badge-sazon-debil {
+  background: var(--col-sazon-debil);
+  color: #fff8e6;
+}
+
+/* -- Frente: arte del personaje -- */
+
+.art-frame {
+  position: absolute;
+  top: 60px;
+  bottom: 190px;
+  left: 84px;
+  width: 432px;
+  border: 5px solid #17121c;
+  border-radius: 18px;
+  background: repeating-linear-gradient(135deg, #fff7e6 0px, #fff7e6 18px, #ffedc7 18px, #ffedc7 36px);
+  overflow: hidden;
+}
+
+.art-frame--full {
+  left: 26px;
+  width: 548px;
+}
+
+.art-imagen {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.art-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #b08a4a;
+}
+
+.art-placeholder-icono {
+  font-size: 64px;
+  opacity: 0.5;
+}
+
+.art-placeholder-texto {
+  font-family: "Baloo 2", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  opacity: 0.6;
+}
+
+.art-shine-wrap {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.art-shine {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 60px;
+  height: 220%;
+  background: rgba(255, 255, 255, 0.35);
+  animation: tc-shine 5s ease-in-out infinite;
+}
+
+@keyframes tc-shine {
+  0% {
+    transform: translateX(-120%) rotate(8deg);
+  }
+  100% {
+    transform: translateX(220%) rotate(8deg);
+  }
+}
+
+/* -- Frente: nombre, descripción, stats -- */
+
+.nombre-banner {
+  position: absolute;
+  top: 340px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #17121c;
+  border: 4px solid #17121c;
+  border-radius: 10px;
+  padding: 8px 26px;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.25);
+  max-width: 520px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-family: "Luckiest Guy", cursive;
+  color: #fff8e6;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.nombre-banner--xl {
+  font-size: 30px;
+}
+
+.nombre-banner--lg {
+  font-size: 25px;
+}
+
+.nombre-banner--md {
+  font-size: 21px;
+}
+
+.nombre-banner--sm {
+  font-size: 18px;
+}
+
+.desc-box {
+  position: absolute;
+  left: 26px;
+  right: 26px;
+  bottom: 98px;
+  height: 88px;
+  background: #fffdf5;
+  border: 4px solid #17121c;
+  border-radius: 14px;
+  padding: 10px 14px;
+  box-shadow: 3px 3px 0 #17121c;
+  overflow: hidden;
+  font-family: "Baloo 2", sans-serif;
+  font-weight: 500;
+  font-style: italic;
+  font-size: 16px;
+  color: #3a2e1e;
+  line-height: 1.3;
+}
+
+.desc-box--full {
+  bottom: 26px;
+  height: 180px;
+}
+
+.stats-bar {
+  position: absolute;
+  left: 26px;
+  right: 26px;
+  bottom: 26px;
+  height: 56px;
+  display: flex;
+  border: 5px solid #17121c;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 3px 3px 0 #17121c;
+}
+
+.stat-atk,
+.stat-def {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: "Luckiest Guy", cursive;
+  font-size: 24px;
+  color: #fff8e6;
+}
+
+.stat-atk {
+  background: #e4572e;
+  border-right: 4px solid #17121c;
+}
+
+.stat-def {
+  background: #2f6690;
+}
+
+/* -- Reverso -- */
+
+.back-swirl {
+  position: absolute;
+  inset: -20%;
+  background: repeating-conic-gradient(from 0deg, #241a30 0deg 12deg, #2c2038 12deg 24deg);
+  opacity: 0.9;
+}
+
+.back-content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.back-logo {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 6px solid #f5c343;
+  background: radial-gradient(circle at 35% 30%, #ffe08a, #f5a623 55%, #d97b1a 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 64px;
+  box-shadow: 0 0 0 8px rgba(0, 0, 0, 0.25) inset;
+}
+
+.back-title {
+  font-family: "Luckiest Guy", cursive;
+  color: #f5c343;
+  font-size: 56px;
+  letter-spacing: 2px;
+  -webkit-text-stroke: 3px #17121c;
+  paint-order: stroke fill;
+  transform: rotate(-3deg);
+}
+
+.back-subtitle {
+  font-family: "Baloo 2", sans-serif;
+  font-weight: 800;
+  color: #e8d9f5;
+  letter-spacing: 6px;
+  font-size: 16px;
+}
+
+/* ---------- Mano ---------- */
+
+.hand-row {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding: 6px 2px;
+  min-height: 156px;
+  align-items: center;
+}
+
+.hand-empty {
+  color: var(--text-dim);
+  font-size: 13px;
+}
+
+/* ---------- Barra de acciones ---------- */
+
+.action-bar {
+  display: flex;
+  justify-content: center;
+  min-height: 46px;
+}
+
+.menu-flotante {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--bg-panel-2);
+  border: var(--stroke-thick);
+  border-radius: 14px;
+  box-shadow: var(--pop-shadow-lg);
+  padding: 8px 12px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.btn-siguiente-fase {
+  font-family: "Luckiest Guy", cursive;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+  padding: 10px 26px;
+  background: linear-gradient(160deg, var(--col-antojito-2), var(--col-antojito));
+  color: var(--ink);
+  border: var(--stroke-thick);
+  box-shadow: var(--pop-shadow-lg);
+}
+
+/* ---------- Modal bote de basura ---------- */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.modal-contenido {
+  background: var(--bg-panel-2);
+  border: var(--stroke-thick);
+  border-radius: 18px;
+  box-shadow: var(--pop-shadow-lg);
+  padding: 16px;
+  max-width: 90vw;
+  max-height: 80vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.modal-contenido h3 {
+  font-family: "Luckiest Guy", cursive;
+  font-size: 18px;
+  color: var(--col-antojito-2);
+  align-self: flex-start;
+}
+
+.modal-cartas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}

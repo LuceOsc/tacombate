@@ -1,0 +1,28 @@
+<svg viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="75%">
+      <stop offset="0%" stop-color="#c98cf0"/>
+      <stop offset="55%" stop-color="#8c4fc9"/>
+      <stop offset="100%" stop-color="#2e1550"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <g fill="none" stroke="#fff3c9" stroke-width="12" opacity="0.7">
+    <circle cx="450" cy="600" r="360"/>
+  </g>
+  <g stroke="#17121c" stroke-width="18" stroke-linejoin="round">
+    <path d="M320 620 Q300 500 380 460 Q400 380 480 400 Q560 380 580 460 Q640 500 610 620 Q660 700 580 760 Q560 840 460 830 Q360 850 330 760 Q250 700 320 620 Z" fill="#fff3c9"/>
+  </g>
+  <g fill="#ffe9a0" opacity="0.8">
+    <path d="M320 620 Q300 500 380 460 Q400 380 480 400 Q560 380 580 460 Q640 500 610 620 Q580 580 450 590 Q340 580 320 620 Z"/>
+  </g>
+  <g fill="none" stroke="#17121c" stroke-width="10" stroke-linecap="round" opacity="0.5">
+    <path d="M400 560 Q450 540 500 560"/>
+    <path d="M390 630 Q450 610 510 630"/>
+  </g>
+  <g fill="none" stroke="#fff8e6" stroke-width="14" stroke-linecap="round">
+    <path d="M450 250 L450 190"/>
+    <path d="M350 280 L310 230"/>
+    <path d="M550 280 L590 230"/>
+  </g>
+</svg>

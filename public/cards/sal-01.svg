@@ -1,0 +1,28 @@
+<svg viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e04b4b"/>
+      <stop offset="100%" stop-color="#7a1616"/>
+    </linearGradient>
+    <linearGradient id="bottle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8be06a"/>
+      <stop offset="100%" stop-color="#3f9c2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <g stroke="#17121c" stroke-width="16" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M300 260 L360 60 L540 60 L600 260 Z" fill="#ffe36b"/>
+    <path d="M310 260 L590 260 L620 1080 Q620 1140 560 1140 L340 1140 Q280 1140 280 1080 Z" fill="url(#bottle)"/>
+    <path d="M340 480 Q450 440 560 480 L560 1060 Q450 1100 340 1060 Z" fill="#2c7a20" opacity="0.35"/>
+  </g>
+  <g fill="#fff8e6" stroke="#17121c" stroke-width="10" stroke-linejoin="round">
+    <path d="M470 320 L370 620 L450 620 L400 900 L640 540 L520 540 Z"/>
+  </g>
+  <g stroke="#fff8e6" stroke-width="14" stroke-linecap="round" fill="none" opacity="0.85">
+    <path d="M120 380 Q60 420 110 470"/>
+    <path d="M780 380 Q840 420 790 470"/>
+    <path d="M100 600 Q40 600 60 660"/>
+    <path d="M800 600 Q860 600 840 660"/>
+  </g>
+  <circle cx="450" cy="120" r="16" fill="#fff8e6" stroke="#17121c" stroke-width="8"/>
+</svg>

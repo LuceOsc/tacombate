@@ -1,0 +1,27 @@
+<svg viewBox="0 0 900 1200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="75%">
+      <stop offset="0%" stop-color="#8fe073"/>
+      <stop offset="55%" stop-color="#3f9c2e"/>
+      <stop offset="100%" stop-color="#12300f"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <g stroke="#17121c" stroke-width="16" stroke-linejoin="round">
+    <rect x="260" y="440" width="380" height="280" rx="30" fill="#f5c343"/>
+    <path d="M260 470 Q450 380 640 470" fill="none" stroke-width="16"/>
+  </g>
+  <g fill="#fff8e6" stroke="#17121c" stroke-width="8">
+    <path d="M300 620 L340 560 L380 620 L420 560 L460 620 L500 560 L540 620 L580 560 L600 620 L600 700 L300 700 Z"/>
+  </g>
+  <g fill="#fff8e6" stroke="#17121c" stroke-width="8">
+    <path d="M300 460 L340 520 L380 460 L420 520 L460 460 L500 520 L540 460 L580 520 L600 460 L600 440 L300 440 Z"/>
+  </g>
+  <g stroke="#17121c" stroke-width="14" stroke-linejoin="round">
+    <path d="M420 700 Q450 780 420 860" fill="none" stroke-dasharray="6 26" stroke-linecap="round"/>
+  </g>
+  <g fill="#17121c">
+    <circle cx="380" cy="900" r="14"/>
+    <circle cx="500" cy="920" r="14"/>
+  </g>
+</svg>
