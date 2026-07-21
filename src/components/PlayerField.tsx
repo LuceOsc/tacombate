@@ -111,7 +111,7 @@ export default function PlayerField({
                   onAmpliar={() =>
                     onAmpliar?.(
                       slot.card,
-                      slot.bocaAbajo,
+                      esRival && slot.bocaAbajo,
                       statsEfectivos(state, jugadorIdx, slot).atk,
                       statsEfectivos(state, jugadorIdx, slot).def
                     )
@@ -139,7 +139,7 @@ export default function PlayerField({
                   card={slot.card}
                   small
                   faceDown={slot.bocaAbajo}
-                  onAmpliar={() => onAmpliar?.(slot.card, slot.bocaAbajo)}
+                  onAmpliar={() => onAmpliar?.(slot.card, esRival && slot.bocaAbajo)}
                 />
               ) : (
                 <span className="slot-label">Salsa</span>
@@ -160,7 +160,7 @@ export default function PlayerField({
                   card={slot.card}
                   small
                   faceDown={slot.bocaAbajo}
-                  onAmpliar={() => onAmpliar?.(slot.card, slot.bocaAbajo)}
+                  onAmpliar={() => onAmpliar?.(slot.card, esRival && slot.bocaAbajo)}
                 />
               ) : (
                 <span className="slot-label">Travesura</span>
