@@ -365,12 +365,12 @@ export function jugarSazon(stateIn: GameState, cardInstanceId: string): GameStat
     jugador.campo.sazonFuerte = { card: carta };
     log(state, `${jugador.nombre} activa el sazón fuerte ${carta.def.nombre}.`);
   } else {
+    if (!hayFuerteEnJuego && jugador.campo.sazonDebil) return state; // ya hay uno, no se puede colocar
     jugador.mano.splice(idxMano, 1);
     if (hayFuerteEnJuego) {
       jugador.botePasura.push(carta);
       log(state, `${carta.def.nombre} es destruido de inmediato: ya hay un sazón fuerte en juego.`);
     } else {
-      if (jugador.campo.sazonDebil) return state;
       jugador.campo.sazonDebil = { card: carta };
       log(state, `${jugador.nombre} activa el sazón ${carta.def.nombre}.`);
     }
