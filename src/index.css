@@ -700,6 +700,22 @@ button:disabled {
   border-color: #4c7ee0;
 }
 
+/* Convención clásica de TCG: un antojito en posición de defensa se
+   muestra rotado de lado (boca arriba o boca abajo), para distinguirlo
+   claramente de uno en ataque. Se contrarrota la lupa para que quede
+   legible y en un punto fijo del casillero. */
+.slot-defensa .card-frame {
+  transform: rotate(90deg);
+}
+
+.slot-defensa .card-frame--selectable:hover {
+  transform: rotate(90deg) translateY(-4px);
+}
+
+.slot-defensa .card-lupa {
+  transform: rotate(-90deg);
+}
+
 .slot-resaltado {
   outline: 3px solid #ffd23f;
   outline-offset: 1px;
