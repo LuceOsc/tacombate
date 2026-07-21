@@ -478,7 +478,8 @@ button:disabled {
   padding: 4px 10px;
 }
 
-.btn-sonido {
+.btn-sonido,
+.btn-historial {
   font-size: 14px;
   padding: 4px 8px;
 }
@@ -492,6 +493,16 @@ button:disabled {
   color: var(--text-dim);
   max-height: 90px;
   overflow-y: auto;
+}
+
+.log-panel--modal {
+  max-height: 50vh;
+  font-size: 13px;
+}
+
+.log-panel--modal div {
+  padding: 3px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
 }
 
 /* ---------- Campo de jugador ---------- */

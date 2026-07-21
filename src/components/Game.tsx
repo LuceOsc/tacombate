@@ -103,6 +103,7 @@ export default function Game({
   const prevTurnoRef = useRef(gameState.turnoDe);
   const aiLock = useRef(false);
   const [sonidoOn, setSonidoOn] = useState(sonidoHabilitado());
+  const [historialAbierto, setHistorialAbierto] = useState(false);
 
   usarSonidoDeJuego(gameState, vsIA ? 0 : null);
   const { flashVida, sacudir } = usarEfectosVisuales(gameState);
@@ -426,6 +427,13 @@ export default function Game({
         </span>
         <div className="top-bar-botones">
           <button
+            onClick={() => setHistorialAbierto(true)}
+            className="btn-historial"
+            title="Ver historial de la partida"
+          >
+            📜
+          </button>
+          <button
             onClick={() => setSonidoOn(alternarSonido())}
             className="btn-sonido"
             title={sonidoOn ? "Silenciar" : "Activar sonido"}
@@ -453,12 +461,6 @@ export default function Game({
         onAmpliar={handleAmpliar}
         flashVida={flashVida[rivalIdx]}
       />
-
-      <div className="log-panel">
-        {gameState.log.slice(-5).map((linea, i) => (
-          <div key={i}>{linea}</div>
-        ))}
-      </div>
 
       <PlayerField
         state={gameState}
@@ -601,6 +603,20 @@ export default function Game({
         }
         onAmpliar={(carta) => handleAmpliar(carta, false)}
       />
+
+      {historialAbierto && (
+        <div className="modal-overlay" onClick={() => setHistorialAbierto(false)}>
+          <div className="modal-contenido" onClick={(e) => e.stopPropagation()}>
+            <h3>Historial de la partida</h3>
+            <div className="log-panel log-panel--modal">
+              {gameState.log.map((linea, i) => (
+                <div key={i}>{linea}</div>
+              ))}
+            </div>
+            <button onClick={() => setHistorialAbierto(false)}>Cerrar</button>
+          </div>
+        </div>
+      )}
 
       {boteAbierto !== null && (
         <div className="modal-overlay" onClick={() => setBoteAbierto(null)}>
